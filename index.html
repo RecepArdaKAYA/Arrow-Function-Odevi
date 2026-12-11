@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <section>
+        <h2>1. Döviz Hesaplama</h2>
+        <label for="tlMiktari">Para Miktarı (TL):</label>
+        <input type="number" id="tlMiktari" placeholder="Örn: 3500"><br><br>
+        
+        <label for="dolarKuru">1 Dolar Kaç TL (Dolar Kuru):</label>
+        <input type="number" id="dolarKuru" placeholder="Örn: 35"><br><br>
+        
+        <button onclick="dovizCalistir()">Dolar Hesapla</button>
+        <pre id="dovizSonuc"></pre>
+    </section>
+
+
+    <section>
+        <h2>2. KDV'li Fiyat Hesaplama</h2>
+        <label for="urunFiyati">Ürün Fiyatı (TL):</label>
+        <input type="number" id="urunFiyati" placeholder="Örn: 1000"><br><br>
+        
+        <label for="kdvOrani">KDV Oranı (%):</label>
+        <input type="number" id="kdvOrani" placeholder="Örn: 20"><br><br>
+        
+        <button onclick="kdvCalistir()">KDV'li Fiyatı Hesapla</button>
+        <pre id="kdvSonuc"></pre>
+    </section>
+
+
+    <section>
+        <h2>3. İndirimli Fiyat Hesaplama</h2>
+        <label for="indirimUrunFiyati">Ürün Fiyatı (TL):</label>
+        <input type="number" id="indirimUrunFiyati" placeholder="Örn: 1500"><br><br>
+        
+        <label for="indirimOrani">İndirim Oranı (%):</label>
+        <input type="number" id="indirimOrani" placeholder="Örn: 20"><br><br>
+        
+        <button onclick="indirimCalistir()">İndirim Hesapla</button>
+        <pre id="indirimSonuc"></pre>
+    </section>
+
+
+    <section>
+        <h2>4. Yakıt Maliyeti Hesaplama</h2>
+        <label for="mesafe">Gidilecek Mesafe (km):</label>
+        <input type="number" id="mesafe" placeholder="Örn: 500"><br><br>
+        
+        <label for="tuketim">100 km'deki Yakıt Tüketimi (litre):</label>
+        <input type="number" id="tuketim" placeholder="Örn: 6"><br><br>
+        
+        <label for="yakitFiyati">Yakıtın Litre Fiyatı (TL):</label>
+        <input type="number" id="yakitFiyati" placeholder="Örn: 45"><br><br>
+        
+        <button onclick="yakitCalistir()">Yakıt Maliyeti Hesapla</button>
+        <pre id="yakitSonuc"></pre>
+    </section>
+
+
+    <section>
+        <h2>5. Elektrik Faturası Hesaplama</h2>
+        <label for="elektrikKwh">Tüketilen Elektrik Miktarı (kWh):</label>
+        <input type="number" id="elektrikKwh" placeholder="Örn: 280"><br><br>
+        
+        <label for="elektrikBirimFiyat">1 kWh Elektrik Ücreti (TL):</label>
+        <input type="number" id="elektrikBirimFiyat" placeholder="Örn: 2.5"><br><br>
+        
+        <button onclick="elektrikCalistir()">Fatura Hesapla</button>
+        <pre id="elektrikSonuc"></pre>
+    </section>
+
+
+    <section>
+        <h2>6. Kargo Ücreti Hesaplama</h2>
+        <label for="sepetTutari">Sepet Tutarı (TL):</label>
+        <input type="number" id="sepetTutari" placeholder="Örn: 750"><br><br>
+        
+        <button onclick="kargoCalistir()">Kargo ve Toplam Tutarı Hesapla</button>
+        <pre id="kargoSonuc"></pre>
+    </section>
+
+
+    <section>
+        <h2>7. Otopark Ücreti Hesaplama</h2>
+        <label for="otoparkSaati">Otoparkta Kalınan Süre (Saat):</label>
+        <input type="number" id="otoparkSaati" placeholder="Örn: 4"><br><br>
+        
+        <button onclick="otoparkCalistir()">Otopark Ücreti Hesapla</button>
+        <pre id="otoparkSonuc"></pre>
+    </section>
+
+
+    <section>
+        <h2>8. İnternet Paketi Kullanım Kontrolü</h2>
+        <label for="toplamPaket">Aylık İnternet Paketi (GB):</label>
+        <input type="number" id="toplamPaket" placeholder="Örn: 20"><br><br>
+        
+        <label for="kullanilanPaket">Kullanılan İnternet Miktarı (GB):</label>
+        <input type="number" id="kullanilanPaket" placeholder="Örn: 17"><br><br>
+        
+        <button onclick="internetCalistir()">Kullanım Durumunu Kontrol Et</button>
+        <pre id="internetSonuc"></pre>
+    </section>
+
+
+    <section>
+        <h2>9. Taksi Ücreti Hesaplama</h2>
+        <label for="taksiMesafe">Gidilen Mesafe (km):</label>
+        <input type="number" id="taksiMesafe" placeholder="Örn: 10"><br><br>
+        
+        <button onclick="taksiCalistir()">Taksi Ücreti Hesapla</button>
+        <pre id="taksiSonuc"></pre>
+    </section>
+
+
+    <section>
+        <h2>10. Mini Uygulama - Restoran Hesap Paylaştırma</h2>
+        <label for="hesapTutari">Hesap Tutarı (TL):</label>
+        <input type="number" id="hesapTutari" placeholder="Örn: 2000"><br><br>
+        
+        <label for="bahsisOrani">Bahşiş Oranı (%):</label>
+        <input type="number" id="bahsisOrani" placeholder="Örn: 10"><br><br>
+        
+        <label for="kisiSayisi">Kişi Sayısı:</label>
+        <input type="number" id="kisiSayisi" placeholder="Örn: 4"><br><br>
+        
+        <button onclick="restoranCalistir()">Hesabı Paylaştır</button>
+        <pre id="restoranSonuc"></pre>
+    </section>
+
+    <script src="kod.js"></script>
+</body>
+</html>
